@@ -1,0 +1,17 @@
+git status
+git add .
+git status 
+git commit -m "added testing files"
+rm testing.py 
+ls
+git status 
+git restore testing.py 
+git status 
+
+git remote add origin https://github.com/sulochana2020/github-for-devops-workshop.git
+ git remote -v
+ git status
+ git puch origin main
+ git push origin master
+ git push origin main
+ git status
